@@ -137,4 +137,4 @@ GestaoServicos.Api/
 
 ## Autor
 
-Preencha com seu nome, LinkedIn e e-mail.
+Nathan Souza
